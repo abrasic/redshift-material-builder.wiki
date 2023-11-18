@@ -1,5 +1,3 @@
-# Settings
-
 These settings can change how you use **RMB** and how **RMB** builds nodes.
 
 ## Delete Nodes Before Build
