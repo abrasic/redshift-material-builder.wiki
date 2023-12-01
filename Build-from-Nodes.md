@@ -5,3 +5,6 @@
 
 ## Usage
 All textures that are being used in Image Texture nodes will be placed in this panel. Next to each texture is a dropdown that will determine its texture type. You can change each one manually or click the `Set by Keywords` button to automatically set them based on the keywords specified in the Settings panel.
+
+### 'Ignore' type
+Setting a texture type to "Ignore" will prevent it from being used in the built material.
