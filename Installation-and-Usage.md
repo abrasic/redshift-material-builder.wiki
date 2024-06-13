@@ -1,13 +1,14 @@
-**RMB** is installed just like any other common addon.
+**RMB** is installed just like any other common add-on.
+
 1. Download the script [here](https://raw.githubusercontent.com/abrasic/redshift-material-builder/main/redshift-material-builder.py).
 2. Open Blender. Go to `Edit > Preferences...`. Select the `Add-ons` tab. Click `Install...` on the top right of the window.
 3. Select the downloaded `redshift-material-builder.py` file.
-4. Tick the box next to the script to enable it.
+4. Tick the box next to its name to enable it.
 
 # Usage
 
 ### Finding RMB
-To use **RMB**, an active object must be selected and should have at least one material assigned to it. If both are the case, you should see an `RMB` tab on the N-Panel of your Shader Editor.
+To use **RMB**, The Redshift Renderer add-on must be enabled. Then make sure you have an object selected that contains at least one assigned material. If all conditions are met, you should see an `RMB` tab on the N-Panel of your Shader Editor.
 
 <img src='https://github.com/abrasic/redshift-material-builder/assets/43157991/1be00565-2552-4182-a54f-395e658411ed' height='350'>
 
